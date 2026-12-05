@@ -5,7 +5,7 @@ go 1.27
 require (
 	github.com/grpc-ecosystem/go-grpc-middleware/v2 v2.3.4
 	github.com/openai/openai-go/v3 v3.111.0
-	github.com/openai/openai-go/v4 v4.0.0
+	github.com/openai/openai-go/v4 v4.3.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/client_model v0.6.3
 	github.com/stretchr/testify v1.12.1
