@@ -1,5 +1,31 @@
 # Changelog
 
+## [1.0.1](https://github.com/KEBABSELLER6/embeddings/compare/v1.0.0...v1.0.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update go dependencies ([94dce37](https://github.com/KEBABSELLER6/embeddings/commit/94dce37aedc8064de692a885136ba489a8343799))
+* **deps:** update go dependencies ([86eb3a5](https://github.com/KEBABSELLER6/embeddings/commit/86eb3a5e998762baeb0c8cfc924cfe3881fcf8f5))
+* **deps:** update go dependencies ([d953231](https://github.com/KEBABSELLER6/embeddings/commit/d9532313455604e3575975fbbe8a99fa4f9e61cf))
+* **deps:** update go dependencies ([e751d22](https://github.com/KEBABSELLER6/embeddings/commit/e751d2224e2169c7950c2456f7037804e6b6a824))
+* **deps:** update go dependencies ([c1121dc](https://github.com/KEBABSELLER6/embeddings/commit/c1121dc98807cad694a0197ab048adc549671ea2))
+* **deps:** update go dependencies ([252a1e3](https://github.com/KEBABSELLER6/embeddings/commit/252a1e3ad886f44ebba654511c8e9c243de104bb))
+* **deps:** update module github.com/openai/openai-go/v3 to v3.105.0 ([67e9558](https://github.com/KEBABSELLER6/embeddings/commit/67e955828bab445421eb7c64c71f88e10dd6de77))
+* **deps:** update module github.com/openai/openai-go/v3 to v3.105.0 ([b34d156](https://github.com/KEBABSELLER6/embeddings/commit/b34d15660277ee2b041310af5d62b6dc294065b8))
+* **deps:** update module github.com/openai/openai-go/v3 to v3.107.0 ([17695ad](https://github.com/KEBABSELLER6/embeddings/commit/17695ad66eaa4aea5757d93eb63d8cb83e796970))
+* **deps:** update module github.com/openai/openai-go/v3 to v3.107.0 ([5ffad0c](https://github.com/KEBABSELLER6/embeddings/commit/5ffad0cbfc88827da5a89642c11ee6095502c01c))
+* **deps:** update module github.com/openai/openai-go/v3 to v3.108.0 ([bde07b1](https://github.com/KEBABSELLER6/embeddings/commit/bde07b1a23b3dcdddfd456698f565577aa9a8e2f))
+* **deps:** update module github.com/openai/openai-go/v3 to v3.108.0 ([149caf8](https://github.com/KEBABSELLER6/embeddings/commit/149caf84410bfcbed8b50faac3d8f1df8cb4b69b))
+* **deps:** update module github.com/openai/openai-go/v3 to v3.111.0 ([8b1b438](https://github.com/KEBABSELLER6/embeddings/commit/8b1b43876087898d1d6100b5b9db0950ff5297bd))
+* **deps:** update module github.com/openai/openai-go/v3 to v3.111.0 ([d6dedbd](https://github.com/KEBABSELLER6/embeddings/commit/d6dedbd55efb653b2924f4ea3789e2f350b567fd))
+* **deps:** update module github.com/openai/openai-go/v3 to v4 ([1fa1fa5](https://github.com/KEBABSELLER6/embeddings/commit/1fa1fa526f5a525b1f05336c3cfad582fa2ced29))
+* **deps:** update module github.com/openai/openai-go/v3 to v4 ([56718a5](https://github.com/KEBABSELLER6/embeddings/commit/56718a54e12b9e87335422c1f2ddc722102c4540))
+* **deps:** update module github.com/openai/openai-go/v3 to v4 ([720c73a](https://github.com/KEBABSELLER6/embeddings/commit/720c73a65212ee588411bc8c72108bb38ae2731a))
+* **deps:** update module github.com/openai/openai-go/v3 to v4 ([6313273](https://github.com/KEBABSELLER6/embeddings/commit/63132733107ebe8d65c1a451e13d53338ab2952e))
+* **deps:** update module github.com/openai/openai-go/v4 to v4.4.0 ([e529cfe](https://github.com/KEBABSELLER6/embeddings/commit/e529cfeb4aaf6ad93cfd2b746de08ead9129b627))
+* **deps:** update module github.com/openai/openai-go/v4 to v4.4.0 ([cb0d463](https://github.com/KEBABSELLER6/embeddings/commit/cb0d46303fe3b329b95408370e5ea35d228c8bd3))
+
 ## [1.0.0](https://github.com/KEBABSELLER6/embeddings/compare/v0.3.0...v1.0.0) (2026-10-30)
 
 
